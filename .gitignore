@@ -1,0 +1,41 @@
+# ---- .NET build ----
+bin/
+obj/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+
+# Build results / artefatos
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# ---- Config de usuário / IDE ----
+*.user
+*.suo
+*.userprefs
+.vs/
+.vscode/
+.idea/
+*.sln.docstates
+
+# ---- Publicação single-file (o .exe tem ~70MB, não versionar) ----
+*.appx
+*.msi
+
+# ---- SO ----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# ---- Diversos ----
+*.log
